@@ -8,12 +8,18 @@ Je suis **traductrice et interprète**.
 
 Je prépare actuellement un Master en *Technologie appliquée à la traduction*.
 
-## Mes centres d'intérêt
+## Mes compétences professionnelles
 
-- Les langues
-- Les voyages
-- Les livres
-- Le café
+1. Traduction juridique
+2. Traduction de l'anglais vers l'espagnol
+3. Interprétation de conférence dans le domaine des droits de l'homme
+
+## Structure du projet
+
+- `index.html`
+- `css/style.css`
+- `README.md`
+- `LICENSE`
 
 ## Mon site web
 
